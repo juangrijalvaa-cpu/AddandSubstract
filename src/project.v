@@ -1,6 +1,6 @@
 `timescale 1ns / 1ps
 
-module tt_un_Suma_Resta(                                         // Inicio de la definición del módulo principal
+module tt_um_Suma_Resta(                                         // Inicio de la definición del módulo principal
     input            CLK100MHZ,                                  // Entrada del reloj interno de 100 MHz de la tarjeta Basys 3
     input      [3:0] A,                                    // Entrada de 4 bits para el primer operando (interruptores sw[3:0])
     input      [3:0] B,                                    // Entrada de 4 bits para el segundo operando (interruptores sw[7:4])
