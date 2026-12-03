@@ -9,11 +9,11 @@ You can also include images in this folder and reference them in the markdown. E
 
 ## How it works
 
-Explain how your project works
+This design performs the addition and subtraction of two 4-bit binary numbers with carry-in using an operation selector and displays the result on a 7-segment BCD display
 
 ## How to test
 
-Explain how to use your project
+In the mode selector, select addition (0) or subtraction (1) to perform the desired operation and enter the data of the numbers to be added or subtracted
 
 ## External hardware
 
